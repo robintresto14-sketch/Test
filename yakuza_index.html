@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Yakuza | Elevate FiveM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <div class="overlay">
+        <h1>YAKUZA</h1>
+        <p>Ehre. Loyalität. Macht.</p>
+    </div>
+</header>
+
+<section class="story">
+    <h2>Unsere Geschichte</h2>
+    <p>
+        Die Yakuza ist eine verschlossene Organisation,
+        die im Schatten von Los Santos operiert.
+        Loyalität, Disziplin und Respekt sind unser Gesetz.
+        Wer Teil der Familie wird, steht niemals allein –
+        aber Verrat wird niemals verziehen.
+    </p>
+</section>
+
+<section class="gallery">
+    <img src="images/yakuza1.jpg" alt="Yakuza Helikopter">
+    <img src="images/yakuza2.jpg" alt="Yakuza Fahrzeuge">
+</section>
+
+<section class="application">
+    <h2>Bewerbung</h2>
+
+    <p class="hint">
+        <strong>Wichtiger Hinweis:</strong><br>
+        Die angegebene <b>IC Telefonnummer</b> wird genutzt, um dich
+        <b>ingame im RP zu kontaktieren</b>.<br>
+        Die Bearbeitung der Bewerbung kann
+        <b>längere Zeit dauern</b>. Bitte habe Geduld.
+    </p>
+
+    <form id="applicationForm">
+        <input type="text" placeholder="Ingame-Name" required>
+        <input type="text" placeholder="IC Telefonnummer" required>
+        <input type="text" placeholder="Dein Name" required>
+        <input type="email" placeholder="Gmail-Adresse" required>
+
+        <textarea placeholder="Welche Erfahrungen hast du auf Elevate gemacht?" required></textarea>
+        <textarea placeholder="In welchen Fraktionen warst du bereits?" required></textarea>
+
+        <button type="submit">Bewerbung absenden</button>
+    </form>
+
+    <p class="hint">
+        Die Rückmeldung erfolgt ausschließlich im RP.
+    </p>
+</section>
+
+<footer>
+    <p>© Yakuza | Elevate FiveM</p>
+</footer>
+
+<script>
+document.getElementById("applicationForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Bewerbung gesendet. Die Rückmeldung erfolgt ingame und kann etwas dauern.");
+    this.reset();
+});
+</script>
+
+</body>
+</html>
